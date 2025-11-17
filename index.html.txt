@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEEZ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>STEEZ — Streetwear Essentials</h1>
+        <p>Premium hoodies made for style.</p>
+    </header>
+
+    <section id="shop">
+        <h2>Hoodies</h2>
+        <img src="assets/images/hoodie1.png" alt="Steez Hoodie" width="300">
+        <img src="assets/images/hoodie2.png" alt="Forest Green Hoodie" width="300">
+    </section>
+
+    <footer>
+        <p>Contact: support@steez.com</p>
+    </footer>
+</body>
+</html>

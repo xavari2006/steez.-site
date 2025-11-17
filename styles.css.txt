@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #111;
+    color: #fff;
+}
+header {
+    padding: 50px;
+}
+section img {
+    margin: 20px;
+    border-radius: 10px;
+}
+footer {
+    margin-top: 50px;
+    font-size: 0.9rem;
+    color: #aaa;
+}
